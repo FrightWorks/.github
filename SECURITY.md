@@ -21,7 +21,11 @@ Please **do not disclose suspected vulnerabilities in public issues, discussions
 
 1. Open the affected repository’s **Security** tab.
 2. Select **Report a vulnerability** and submit a private report.
-3. If that option isn’t available, contact a maintainer privately. The [FrightWorks Discord](https://discord.gg/DnE5QcpNUF) is a good place to start: ask for a maintainer there, and keep the details for a direct message.
+3. If that option isn’t available, contact a maintainer privately:
+   - [Loneranger419](https://github.com/Loneranger419): email therider@unmarkedrider.com, or a direct message on the [FrightWorks Discord](https://discord.gg/DnE5QcpNUF).
+   - [BitsofBits](https://github.com/BitsofBitsofBitsofBits): a direct message on the [FrightWorks Discord](https://discord.gg/DnE5QcpNUF).
+
+   Keep the details out of public channels.
 
 ## What to include
 

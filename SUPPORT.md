@@ -6,7 +6,7 @@
   Frights also has a [player's guide](https://github.com/FrightWorks/FrightWorks-no100f/blob/main/docs/playing.md)
   and a page on [which disc image works](https://github.com/FrightWorks/FrightWorks-no100f/blob/main/docs/disc.md).
 - **Ask on the [FrightWorks Discord](https://discord.gg/DnE5QcpNUF)** for help, mods and news.
-- Or ask in [Discussions](https://github.com/FrightWorks/FrightWorks-no100f/discussions) (Q&A).
+- Or ask in [FrightWorks Discussions](https://github.com/orgs/FrightWorks/discussions) (Q&A).
 
 ## Bugs
 

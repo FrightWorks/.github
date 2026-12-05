@@ -5,8 +5,10 @@ Thanks for helping. These rules apply to every FrightWorks repository. A reposit
 
 ## Before you start
 
-- For anything bigger than a small fix, open an issue or ask on the [FrightWorks Discord](https://discord.gg/DnE5QcpNUF)
-  first, so two people don't build the same thing and so the change fits where the project is going.
+- For anything bigger than a small fix, open an issue, start a
+  [discussion](https://github.com/orgs/FrightWorks/discussions) or ask on the
+  [FrightWorks Discord](https://discord.gg/DnE5QcpNUF) first, so two people don't build the same thing and so the
+  change fits where the project is going.
 - Read the repository's README and its build docs. Using an AI agent? Have it read the repository's
   `.agents/REPO.md` first, where there is one.
 
@@ -44,7 +46,7 @@ Don't report security problems in public. See [SECURITY.md](SECURITY.md).
 ## License and credit
 
 By contributing, you agree that your work is released under the license of the repository you contribute to.
-Contributors are credited; a maintainer will add you to the credits when your first contribution lands.
+Contributors are credited in the project's README and credits.
 
 ## Conduct
 

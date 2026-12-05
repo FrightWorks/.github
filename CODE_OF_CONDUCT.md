@@ -23,9 +23,14 @@ FrightWorks Discord, and anywhere you represent the project.
 
 ## Reporting
 
-If someone breaks this code, or you're not sure whether something is OK, tell a maintainer privately: message one on
-the [FrightWorks Discord](https://discord.gg/DnE5QcpNUF). Reports are handled as confidentially as we can. If the
-problem involves a maintainer, contact a different one.
+If someone breaks this code, or you're not sure whether something is OK, tell a maintainer privately:
+
+- [Loneranger419](https://github.com/Loneranger419): email therider@unmarkedrider.com, or a direct message on the
+  [FrightWorks Discord](https://discord.gg/DnE5QcpNUF).
+- [BitsofBits](https://github.com/BitsofBitsofBitsofBits): a direct message on the
+  [FrightWorks Discord](https://discord.gg/DnE5QcpNUF).
+
+Reports are handled as confidentially as we can. If the problem involves one of them, contact the other.
 
 ## What happens
 

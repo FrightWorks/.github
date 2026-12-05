@@ -97,8 +97,7 @@ reimplemented underneath. Your disc image supplies the game's data, so none of i
 | Repository | What it is |
 | --- | --- |
 | [FrightWorks-no100f](https://github.com/FrightWorks/FrightWorks-no100f) | The Night of 100 Frights port and its launcher |
-| [FrightWorks-site](https://github.com/FrightWorks/FrightWorks-site) | Source of [frightworks.dev](https://frightworks.dev) |
-| [download-stats](https://github.com/FrightWorks/download-stats) | Download counts per file and version, shown at [frightworks.dev/stats](https://frightworks.dev/stats/) |
+| [FrightWorks-site](https://github.com/FrightWorks/FrightWorks-site) | Source of [frightworks.dev](https://frightworks.dev), and the collector behind the download counts at [frightworks.dev/stats](https://frightworks.dev/stats/) |
 
 ## Get involved
 

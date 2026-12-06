@@ -1,91 +1,106 @@
-<div align="center">
+<h1 align="center">
+  <img src="images/banner.png" alt="FrightWorks: Scooby-Doo! classics, rebuilt for PC" width="100%">
+</h1>
 
-# 👻 FrightWorks
-
-**Unofficial PC ports of Scooby-Doo! games.**
-
-The GameCube originals, recompiled into native programs: no emulator in between, and no game data included.
-Bring your own disc.
-
-[**frightworks.dev**](https://frightworks.dev) ·
-[Download](https://github.com/FrightWorks/FrightWorks-no100f/releases/latest) ·
-[Report a bug](https://github.com/FrightWorks/FrightWorks-no100f/issues) ·
-[Download stats](https://frightworks.dev/stats/) ·
-[Credits](https://frightworks.dev/credits/)
-
-[![Latest release](https://img.shields.io/github/v/release/FrightWorks/FrightWorks-no100f?label=Night%20of%20100%20Frights&color=f4a63a&labelColor=171b3d)](https://github.com/FrightWorks/FrightWorks-no100f/releases/latest)
-[![License: GPLv3](https://img.shields.io/badge/license-GPLv3-7b86e8?labelColor=171b3d)](https://github.com/FrightWorks/FrightWorks-no100f/blob/main/LICENSE)
-[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/1163-scooby-doo-night-of-100-frights/)
-
-<img src="images/no100f-courtyard.jpg" alt="Mystic Manor's courtyard in widescreen at 4K" width="100%">
-
-</div>
-
-## The games
-
-| Game | Original | Status |
-| --- | --- | --- |
-| [**Night of 100 Frights**](https://frightworks.dev/games/no100f/) | GameCube · 2002 | ![Playable](https://img.shields.io/badge/playable-Windows%20%C2%B7%20Linux%20beta-2fa96f?labelColor=171b3d) |
-| [**Unmasked**](https://frightworks.dev/games/unmasked/) | GameCube · 2005 | ![In development](https://img.shields.io/badge/in%20development-coming%20soon-f4a63a?labelColor=171b3d) |
-| [**Mystery Mayhem**](https://frightworks.dev/games/mystery-mayhem/) | GameCube · 2004 | ![Planned](https://img.shields.io/badge/planned-after%20Unmasked-8c8cae?labelColor=171b3d) |
-
----
-
-### Night of 100 Frights
-
-The 2002 GameCube game, recompiled for Windows and Linux. Continues
-[Scooby-Doo: Refrightened](https://github.com/josiahg2502-glitch/Scooby-Doo-Refrightened) by JosiahG.
-
-<p>
-  <img src="images/no100f-cinematic.jpg" width="49%" alt="Cinematic 2.39:1">
-  <img src="images/no100f-pause-ultrawide.jpg" width="49%" alt="21:9 with Xbox button prompts">
+<p align="center">
+  <b>Unofficial PC ports of Scooby-Doo! games.</b><br>
+  The GameCube originals, recompiled into native programs.<br>
+  No emulator, and no game data included: bring your own disc.
 </p>
 
-- **Up to 4K** with MSAA, cartoon ink outlines and HDR
-- **True widescreen**: 16:9, fill, cinematic 2.39:1, or the original 4:3
-- **60 fps**, or the original 30
-- **Optional HD texture pack** by dogerki, downloaded from the launcher
-- **Any gamepad**, with Xbox, PlayStation or Nintendo button prompts, plus optional original Xbox controls
-- The Xbox edition's Creeper window animation, back in Mystic Manor's courtyard
-- Mods, memory-card saves, holiday events, and automatic updates for the installed version
+<p align="center">
+  <a href="https://frightworks.dev">Website</a> ·
+  <a href="https://discord.gg/DnE5QcpNUF">Discord</a> ·
+  <a href="https://frightworks.dev/stats/">Download stats</a> ·
+  <a href="https://frightworks.dev/credits/">Credits</a>
+</p>
 
-**You need:** Windows 10 or 11 (64-bit), or x86_64 Linux for the beta, and your own copy of the GameCube USA disc,
-v1.01 (GIHE78, revision 1), as `.iso`, `.gcm` or `.ciso`.
+<p align="center">
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f/releases/latest"><img alt="Latest release of Night of 100 Frights" src="https://img.shields.io/github/v/release/FrightWorks/FrightWorks-no100f?label=Night%20of%20100%20Frights&color=f4a63a&labelColor=171b3d"></a>
+  <a href="https://discord.gg/DnE5QcpNUF"><img alt="Discord" src="https://img.shields.io/discord/1574226034293735575?label=Discord&logo=discord&logoColor=white&color=2fa96f&labelColor=171b3d"></a>
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f/blob/main/LICENSE"><img alt="License: GPLv3" src="https://img.shields.io/badge/license-GPLv3-7b86e8?labelColor=171b3d"></a>
+  <a href="https://playported.com/ports/1163-scooby-doo-night-of-100-frights/"><img alt="Listed on PlayPorted" src="https://playported.com/badge.svg"></a>
+</p>
 
-[**⬇ Windows installer**](https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks-win-Setup.exe) ·
-[**⬇ Linux AppImage (beta)**](https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks.AppImage) ·
-[All downloads](https://github.com/FrightWorks/FrightWorks-no100f/releases/latest) ·
-[Game page and FAQ](https://frightworks.dev/games/no100f/) ·
-[Player's guide](https://frightworks.dev/games/no100f/guide/) ·
-[Source](https://github.com/FrightWorks/FrightWorks-no100f)
+## Night of 100 Frights
 
-### Unmasked: coming soon
+![Playable](https://img.shields.io/badge/playable-Windows%20%C2%B7%20Linux%20beta-2fa96f?labelColor=171b3d)
+
+The 2002 GameCube game as a native game for Windows and Linux. Continues
+[Scooby-Doo: Refrightened](https://github.com/josiahg2502-glitch/Scooby-Doo-Refrightened) by JosiahG.
+
+<a href="https://frightworks.dev/games/no100f/"><img src="images/no100f-courtyard.jpg" alt="Mystic Manor's courtyard in widescreen at 4K" width="100%"></a>
+
+<p align="center">
+  <img src="images/no100f-manor-hall.jpg" width="32%" alt="Scooby inside Mystic Manor's hall">
+  <img src="images/no100f-shipwreck.jpg" width="32%" alt="The shipwreck in the rain">
+  <img src="images/no100f-cliffs.jpg" width="32%" alt="Scooby on a wooden walkway at the cliffs">
+</p>
+
+<p align="center">
+  <sub>See what the port changes, before and after, on <a href="https://frightworks.dev/games/no100f/">frightworks.dev</a>.</sub>
+</p>
+
+- **Picture:** up to 4K in true widescreen (16:9, fill, cinematic 2.39:1) or the original 4:3, at 30 or 60 fps, with
+  MSAA, HDR, motion blur and cartoon ink outlines
+- **Controls:** gamepads and keyboard, with button prompts for your Xbox, PlayStation or Nintendo controller
+- **Saves, packs and mods:** GameCube memory-card saves, optional HD texture packs from the launcher, and mods
+- **From your other discs:** optional live story cutscenes, uncompressed textures and hiss-free sound from your own
+  PS2 or Xbox disc
+
+The [README](https://github.com/FrightWorks/FrightWorks-no100f#features) has the full list.
+
+**You need** Windows 10 or 11 (64-bit), or Linux x86_64 for the beta, and your own copy of the GameCube USA disc,
+v1.01 (`GIHE78`, revision 1), as `.iso`, `.gcm` or `.ciso`.
+
+<p align="center">
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks-win-Setup.exe"><img alt="Download for Windows (installer)" src="images/download-windows.svg" height="46"></a>
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks.AppImage"><img alt="Download for Linux (AppImage)" src="images/download-linux.svg" height="46"></a>
+  <a href="https://recomplauncher.com/game/frightworks-no100f"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="46"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f/releases/latest">All downloads</a> ·
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f#get-started">Get started</a> ·
+  <a href="https://frightworks.dev/games/no100f/">Game page and FAQ</a> ·
+  <a href="https://frightworks.dev/games/no100f/guide/">Player's guide</a> ·
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f">Source</a>
+</p>
+
+## Coming next
+
+### Unmasked
+
+![In development](https://img.shields.io/badge/in%20development-coming%20soon-f4a63a?labelColor=171b3d)
+
+<a href="https://frightworks.dev/games/unmasked/"><img src="images/unmasked-aquarium.jpg" align="right" width="40%" alt="The aquarium level of the Unmasked port in widescreen"></a>
 
 The 2005 GameCube game, recompiled for Windows, made the same way as Night of 100 Frights. In the works: up to 4K,
 widescreen up to 2.39:1, 120 or 180 fps with frame interpolation, HDR, and gamepads with matching button prompts.
-You'll need your own copy of the GameCube USA disc (G5DE78).
+You'll need your own copy of the GameCube USA disc (`G5DE78`).
 
-<p>
-  <img src="images/unmasked-aquarium.jpg" width="49%" alt="The aquarium level in widescreen">
-  <img src="images/unmasked-chinatown.jpg" width="49%" alt="Chinatown docks">
-</p>
+[Game page](https://frightworks.dev/games/unmasked/) ·
+[Source](https://github.com/FrightWorks/FrightWorks-unmasked)
 
-<sub>Work in progress: screenshots from the port as of October 2026.
-[More on the game page](https://frightworks.dev/games/unmasked/).</sub>
+<sub>Work in progress: a screenshot from the port as of October 2026.</sub>
 
-### Mystery Mayhem: planned
+<br clear="right">
 
-<img src="images/mystery-mayhem-title.png" align="right" width="240" alt="Title screen of the original Scooby-Doo! Mystery Mayhem">
+### Mystery Mayhem
+
+![Planned](https://img.shields.io/badge/planned-after%20Unmasked-8c8cae?labelColor=171b3d)
+
+<a href="https://frightworks.dev/games/mystery-mayhem/"><img src="images/mystery-mayhem-title.png" align="right" width="40%" alt="Title screen of the original Scooby-Doo! Mystery Mayhem"></a>
 
 A port of the 2004 GameCube game is planned after Unmasked. In the original, someone has freed thousands of ghosts and
 monsters from a magic book, the Tome of Doom, and Scooby and Shaggy have to catch them again across five locations, from
 Hambridge Library to a bayou.
 
-Details will appear on [the game page](https://frightworks.dev/games/mystery-mayhem/) once work starts.
+[Game page](https://frightworks.dev/games/mystery-mayhem/)
+
+<sub>The picture is the original game's title screen, not the port.</sub>
 
 <br clear="right">
-
----
 
 ## How it works
 
@@ -98,15 +113,21 @@ reimplemented underneath. Your disc image supplies the game's data, so none of i
 | Repository | What it is |
 | --- | --- |
 | [FrightWorks-no100f](https://github.com/FrightWorks/FrightWorks-no100f) | The Night of 100 Frights port and its launcher |
+| [FrightWorks-unmasked](https://github.com/FrightWorks/FrightWorks-unmasked) | The Unmasked port, in development |
 | [FrightWorks-site](https://github.com/FrightWorks/FrightWorks-site) | Source of [frightworks.dev](https://frightworks.dev), and the collector behind the download counts at [frightworks.dev/stats](https://frightworks.dev/stats/) |
 
 ## Get involved
 
-- 🎨 **Wanted: a launcher artist.** The launcher's haunted-mansion art is a placeholder, and we'd like it redrawn in
-  the style of the original show. [What's needed](https://github.com/FrightWorks/FrightWorks-no100f/blob/main/docs/launcher-art.md).
-- 🐧 **Trying the Linux beta?** Tell us how it runs on your setup in the
-  [issue tracker](https://github.com/FrightWorks/FrightWorks-no100f/issues).
-- 🐛 **Found a bug?** [Open an issue](https://github.com/FrightWorks/FrightWorks-no100f/issues) and say what happened.
+| You want to | Where to go |
+| --- | --- |
+| Get help, find mods or follow news | The [FrightWorks Discord](https://discord.gg/DnE5QcpNUF), or [Discussions](https://github.com/orgs/FrightWorks/discussions) |
+| Report a bug | [Open an issue](https://github.com/FrightWorks/FrightWorks-no100f/issues) in the game's repository and say what happened |
+| Try the Linux beta | Tell us how it runs on your setup in the [issue tracker](https://github.com/FrightWorks/FrightWorks-no100f/issues) |
+| Contribute code | Read [Contributing](https://github.com/FrightWorks/.github/blob/main/CONTRIBUTING.md) first, then the repository's own README |
+| Report a security problem | Not in public: see [Security](https://github.com/FrightWorks/.github/blob/main/SECURITY.md) |
+
+> **Artists wanted:** the Night of 100 Frights launcher needs new art in the style of the original show.
+> [Details](https://github.com/FrightWorks/FrightWorks-no100f/blob/main/docs/launcher-art.md).
 
 ---
 

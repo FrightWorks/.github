@@ -69,39 +69,38 @@ v1.01 (`GIHE78`, revision 1), as `.iso`, `.gcm` or `.ciso`.
 
 ## Coming next
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Unmasked</h3>
-      <p><img alt="In development" src="https://img.shields.io/badge/in%20development-coming%20soon-f4a63a?labelColor=171b3d"></p>
-      <a href="https://frightworks.dev/games/unmasked/"><img src="images/unmasked-aquarium.jpg" alt="Scooby in the aquarium level of the Unmasked port" width="100%"></a>
-      <p>
-        The 2005 GameCube game, recompiled for Windows, made the same way as Night of 100 Frights. In the works: up
-        to 4K, widescreen up to 2.39:1, 120 or 180 fps with frame interpolation, HDR, and gamepads with matching
-        button prompts. You'll need your own copy of the GameCube USA disc (<code>G5DE78</code>).
-      </p>
-      <p>
-        <a href="https://frightworks.dev/games/unmasked/">Game page</a> ·
-        <a href="https://github.com/FrightWorks/FrightWorks-unmasked">Source</a>
-      </p>
-      <p><sub>Work in progress: a screenshot from the port as of October 2026.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Mystery Mayhem</h3>
-      <p><img alt="Planned" src="https://img.shields.io/badge/planned-after%20Unmasked-8c8cae?labelColor=171b3d"></p>
-      <a href="https://frightworks.dev/games/mystery-mayhem/"><img src="images/mystery-mayhem-title.png" alt="Title screen of the original Scooby-Doo! Mystery Mayhem" width="100%"></a>
-      <p>
-        A port of the 2004 GameCube game is planned after Unmasked. In the original, someone has freed thousands of
-        ghosts and monsters from a magic book, the Tome of Doom, and Scooby and Shaggy have to catch them again
-        across five locations, from Hambridge Library to a bayou.
-      </p>
-      <p>
-        <a href="https://frightworks.dev/games/mystery-mayhem/">Game page</a>
-      </p>
-      <p><sub>The original game's title screen, not the port.</sub></p>
-    </td>
-  </tr>
-</table>
+### Unmasked
+
+<a href="https://frightworks.dev/games/unmasked/"><img src="images/unmasked-aquarium.jpg" align="right" width="40%" alt="The aquarium level of the Unmasked port in widescreen"></a>
+
+![In development](https://img.shields.io/badge/in%20development-coming%20soon-f4a63a?labelColor=171b3d)
+
+The 2005 GameCube game, recompiled for Windows, made the same way as Night of 100 Frights. In the works: up to 4K,
+widescreen up to 2.39:1, 120 or 180 fps with frame interpolation, HDR, and gamepads with matching button prompts.
+You'll need your own copy of the GameCube USA disc (`G5DE78`).
+
+[Game page](https://frightworks.dev/games/unmasked/) ·
+[Source](https://github.com/FrightWorks/FrightWorks-unmasked)
+
+<sub>Work in progress: a screenshot from the port as of October 2026.</sub>
+
+<br clear="right">
+
+### Mystery Mayhem
+
+<a href="https://frightworks.dev/games/mystery-mayhem/"><img src="images/mystery-mayhem-title.png" align="right" width="40%" alt="Title screen of the original Scooby-Doo! Mystery Mayhem"></a>
+
+![Planned](https://img.shields.io/badge/planned-after%20Unmasked-8c8cae?labelColor=171b3d)
+
+A port of the 2004 GameCube game is planned after Unmasked. In the original, someone has freed thousands of ghosts and
+monsters from a magic book, the Tome of Doom, and Scooby and Shaggy have to catch them again across five locations, from
+Hambridge Library to a bayou.
+
+[Game page](https://frightworks.dev/games/mystery-mayhem/)
+
+<sub>The picture is the original game's title screen, not the port.</sub>
+
+<br clear="right">
 
 ## How it works
 

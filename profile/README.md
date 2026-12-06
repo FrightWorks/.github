@@ -44,7 +44,7 @@ The 2002 GameCube game, recompiled for Windows and Linux. Continues
 - **Up to 4K** with MSAA, cartoon ink outlines and HDR
 - **True widescreen**: 16:9, fill, cinematic 2.39:1, or the original 4:3
 - **60 fps**, or the original 30
-- **Built-in HD texture pack** by dogerki
+- **Optional HD texture pack** by dogerki, downloaded from the launcher
 - **Any gamepad**, with Xbox, PlayStation or Nintendo button prompts, plus optional original Xbox controls
 - The Xbox edition's Creeper window animation, back in Mystic Manor's courtyard
 - Mods, memory-card saves, holiday events, and automatic updates for the installed version
@@ -56,6 +56,7 @@ v1.01 (GIHE78, revision 1), as `.iso`, `.gcm` or `.ciso`.
 [**⬇ Linux AppImage (beta)**](https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks.AppImage) ·
 [All downloads](https://github.com/FrightWorks/FrightWorks-no100f/releases/latest) ·
 [Game page and FAQ](https://frightworks.dev/games/no100f/) ·
+[Player's guide](https://frightworks.dev/games/no100f/guide/) ·
 [Source](https://github.com/FrightWorks/FrightWorks-no100f)
 
 ### Unmasked: coming soon
@@ -102,7 +103,7 @@ reimplemented underneath. Your disc image supplies the game's data, so none of i
 ## Get involved
 
 - 🎨 **Wanted: a launcher artist.** The launcher's haunted-mansion art is a placeholder, and we'd like it redrawn in
-  the style of the original show. [What's needed](https://github.com/FrightWorks/FrightWorks-no100f#wanted-an-artist-for-the-launcher).
+  the style of the original show. [What's needed](https://github.com/FrightWorks/FrightWorks-no100f/blob/main/docs/launcher-art.md).
 - 🐧 **Trying the Linux beta?** Tell us how it runs on your setup in the
   [issue tracker](https://github.com/FrightWorks/FrightWorks-no100f/issues).
 - 🐛 **Found a bug?** [Open an issue](https://github.com/FrightWorks/FrightWorks-no100f/issues) and say what happened.

@@ -4,8 +4,8 @@
 
 <p align="center">
   <b>Unofficial PC ports of Scooby-Doo! games.</b><br>
-  The GameCube originals, recompiled into native programs: no emulator, and no game data included.
-  Bring your own disc.
+  The GameCube originals, recompiled into native programs.<br>
+  No emulator, and no game data included: bring your own disc.
 </p>
 
 <p align="center">
@@ -54,9 +54,9 @@ The [README](https://github.com/FrightWorks/FrightWorks-no100f#features) has the
 v1.01 (`GIHE78`, revision 1), as `.iso`, `.gcm` or `.ciso`.
 
 <p align="center">
-  <a href="https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks-win-Setup.exe"><img alt="Download for Windows (installer)" src="images/download-windows.svg"></a>
-  <a href="https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks.AppImage"><img alt="Download for Linux (AppImage)" src="images/download-linux.svg"></a>
-  <a href="https://recomplauncher.com/game/frightworks-no100f"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg"></a>
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks-win-Setup.exe"><img alt="Download for Windows (installer)" src="images/download-windows.svg" height="46"></a>
+  <a href="https://github.com/FrightWorks/FrightWorks-no100f/releases/latest/download/FrightWorks.AppImage"><img alt="Download for Linux (AppImage)" src="images/download-linux.svg" height="46"></a>
+  <a href="https://recomplauncher.com/game/frightworks-no100f"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="46"></a>
 </p>
 
 <p align="center">
@@ -74,7 +74,7 @@ v1.01 (`GIHE78`, revision 1), as `.iso`, `.gcm` or `.ciso`.
     <td width="50%" valign="top">
       <h3>Unmasked</h3>
       <p><img alt="In development" src="https://img.shields.io/badge/in%20development-coming%20soon-f4a63a?labelColor=171b3d"></p>
-      <a href="https://frightworks.dev/games/unmasked/"><img src="images/unmasked-aquarium.jpg" alt="The aquarium level of the Unmasked port in widescreen" width="100%"></a>
+      <a href="https://frightworks.dev/games/unmasked/"><img src="images/unmasked-aquarium.jpg" alt="Scooby in the aquarium level of the Unmasked port" width="100%"></a>
       <p>
         The 2005 GameCube game, recompiled for Windows, made the same way as Night of 100 Frights. In the works: up
         to 4K, widescreen up to 2.39:1, 120 or 180 fps with frame interpolation, HDR, and gamepads with matching

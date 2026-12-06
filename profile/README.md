@@ -31,10 +31,10 @@ The 2002 GameCube game as a native game for Windows and Linux. Continues
 
 <a href="https://frightworks.dev/games/no100f/"><img src="images/no100f-courtyard.jpg" alt="Mystic Manor's courtyard in widescreen at 4K" width="100%"></a>
 
-<p>
-  <img src="images/no100f-manor-hall.jpg" width="32.8%" alt="Scooby inside Mystic Manor's hall">
-  <img src="images/no100f-shipwreck.jpg" width="32.8%" alt="The shipwreck in the rain">
-  <img src="images/no100f-cliffs.jpg" width="32.8%" alt="Scooby on a wooden walkway at the cliffs">
+<p align="center">
+  <img src="images/no100f-manor-hall.jpg" width="32%" alt="Scooby inside Mystic Manor's hall">
+  <img src="images/no100f-shipwreck.jpg" width="32%" alt="The shipwreck in the rain">
+  <img src="images/no100f-cliffs.jpg" width="32%" alt="Scooby on a wooden walkway at the cliffs">
 </p>
 
 <p align="center">

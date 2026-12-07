@@ -44,7 +44,7 @@ The 2002 GameCube game as a native game for Windows and Linux. Continues
 - **Picture:** up to 4K in true widescreen (16:9, fill, cinematic 2.39:1) or the original 4:3, at 30 or 60 fps, with
   MSAA, HDR, motion blur and cartoon ink outlines
 - **Controls:** gamepads and keyboard, with button prompts for your Xbox, PlayStation or Nintendo controller
-- **Saves, packs and mods:** GameCube memory-card saves, optional HD texture packs from the launcher, and mods
+- **Saves, packs and mods:** GameCube memory-card saves, optional HD texture packs to download in game, and mods
 - **From your other discs:** optional live story cutscenes, uncompressed textures and hiss-free sound from your own
   PS2 or Xbox disc
 
@@ -75,7 +75,7 @@ v1.01 (`GIHE78`, revision 1), as `.iso`, `.gcm` or `.ciso`.
 
 <a href="https://frightworks.dev/games/unmasked/"><img src="images/unmasked-aquarium.jpg" align="right" width="40%" alt="The aquarium level of the Unmasked port in widescreen"></a>
 
-The 2005 GameCube game, recompiled for Windows, made the same way as Night of 100 Frights. In the works: up to 4K,
+The 2005 GameCube game, recompiled for Windows and Linux, made the same way as Night of 100 Frights. In the works: up to 4K,
 widescreen up to 2.39:1, 120 or 180 fps with frame interpolation, HDR, and gamepads with matching button prompts.
 You'll need your own copy of the GameCube USA disc (`G5DE78`).
 
@@ -112,8 +112,9 @@ reimplemented underneath. Your disc image supplies the game's data, so none of i
 
 | Repository | What it is |
 | --- | --- |
-| [FrightWorks-no100f](https://github.com/FrightWorks/FrightWorks-no100f) | The Night of 100 Frights port and its launcher |
+| [FrightWorks-no100f](https://github.com/FrightWorks/FrightWorks-no100f) | The Night of 100 Frights port |
 | [FrightWorks-unmasked](https://github.com/FrightWorks/FrightWorks-unmasked) | The Unmasked port, in development |
+| [FrightWorks-launcher](https://github.com/FrightWorks/FrightWorks-launcher) | The FrightWorks Launcher: one launcher that installs, updates and starts every FrightWorks game |
 | [FrightWorks-site](https://github.com/FrightWorks/FrightWorks-site) | Source of [frightworks.dev](https://frightworks.dev), and the collector behind the download counts at [frightworks.dev/stats](https://frightworks.dev/stats/) |
 
 ## Get involved
@@ -126,7 +127,7 @@ reimplemented underneath. Your disc image supplies the game's data, so none of i
 | Contribute code | Read [Contributing](https://github.com/FrightWorks/.github/blob/main/CONTRIBUTING.md) first, then the repository's own README |
 | Report a security problem | Not in public: see [Security](https://github.com/FrightWorks/.github/blob/main/SECURITY.md) |
 
-> **Artists wanted:** the Night of 100 Frights launcher needs new art in the style of the original show.
+> **Artists wanted:** the FrightWorks Launcher needs new art in the style of the original show.
 > [Details](https://github.com/FrightWorks/FrightWorks-no100f/blob/main/docs/launcher-art.md).
 
 ---

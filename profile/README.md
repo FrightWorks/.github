@@ -127,9 +127,6 @@ reimplemented underneath. Your disc image supplies the game's data, so none of i
 | Contribute code | Read [Contributing](https://github.com/FrightWorks/.github/blob/main/CONTRIBUTING.md) first, then the repository's own README |
 | Report a security problem | Not in public: see [Security](https://github.com/FrightWorks/.github/blob/main/SECURITY.md) |
 
-> **Artists wanted:** the FrightWorks Launcher needs new art in the style of the original show.
-> [Details](https://github.com/FrightWorks/FrightWorks-no100f/blob/main/docs/launcher-art.md).
-
 ---
 
 <sub>Unofficial fan project. Scooby-Doo ™ & © Hanna-Barbera / Warner Bros. Night of 100 Frights © THQ / Warner Bros.
